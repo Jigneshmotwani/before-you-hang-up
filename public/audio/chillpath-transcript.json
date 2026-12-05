@@ -1,0 +1,217 @@
+{
+  "durationMs": 138240,
+  "utterances": [
+    {
+      "id": "u1",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Hey Priya, thanks for squeezing me in. Rough morning at the warehouse?",
+      "startMs": 300,
+      "endMs": 4201
+    },
+    {
+      "id": "u2",
+      "speaker": "client",
+      "speakerName": "Priya Nair (Head of Operations)",
+      "text": "Ha, freezing literally. I've got fifteen minutes before the next dispatch shift, let's jump in.",
+      "startMs": 4601,
+      "endMs": 9895,
+      "tags": [
+        "no-op"
+      ]
+    },
+    {
+      "id": "u3",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Walk me through what actually breaks on a bad day — forget software for a second.",
+      "startMs": 10345,
+      "endMs": 15407
+    },
+    {
+      "id": "u4",
+      "speaker": "client",
+      "speakerName": "Priya Nair (Head of Operations)",
+      "text": "We run forty refrigerated vans with vaccines and seafood. A reefer warms up in traffic, nobody catches it, and suddenly our WhatsApp group explodes after a clinic rejects the delivery.",
+      "startMs": 15857,
+      "endMs": 26910,
+      "tags": [
+        "spec"
+      ]
+    },
+    {
+      "id": "u5",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Brutal. What if a monitoring agent watches the IoT feed and flags only vans warming above two degrees, with a live route map?",
+      "startMs": 27460,
+      "endMs": 35401
+    },
+    {
+      "id": "u6",
+      "speaker": "client",
+      "speakerName": "Priya Nair (Head of Operations)",
+      "text": "Okay, yeah — seeing every van on one map where warming units turn red right away would beat chasing spreadsheets.",
+      "startMs": 35901,
+      "endMs": 42681,
+      "tags": [
+        "v1",
+        "arch-v1"
+      ],
+      "triggerHint": "v1"
+    },
+    {
+      "id": "u7",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "And when a van goes red, is an alert to dispatch enough?",
+      "startMs": 43381,
+      "endMs": 46725
+    },
+    {
+      "id": "u8",
+      "speaker": "client",
+      "speakerName": "Priya Nair (Head of Operations)",
+      "text": "No, not just an alert — we already drown in alerts. Tell us what cargo is inside, minutes until spoilage, and what the nearest backup depot is to swap it.",
+      "startMs": 47175,
+      "endMs": 57299,
+      "tags": [
+        "v2",
+        "workflow"
+      ],
+      "triggerHint": "v2"
+    },
+    {
+      "id": "u9",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Got it — the agent calculates spoilage risk and proposes the depot swap. Should it message the customer too?",
+      "startMs": 57999,
+      "endMs": 65383
+    },
+    {
+      "id": "u10",
+      "speaker": "client",
+      "speakerName": "Priya Nair (Head of Operations)",
+      "text": "No, hard rule there. Dispatchers must call customers personally — AI never messages customers. We got burned by an auto-text before.",
+      "startMs": 65833,
+      "endMs": 75585,
+      "tags": [
+        "constraint-A"
+      ]
+    },
+    {
+      "id": "u11",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Understood, human calls only. How should dispatch trigger the swap plan?",
+      "startMs": 76185,
+      "endMs": 81108
+    },
+    {
+      "id": "u12",
+      "speaker": "client",
+      "speakerName": "Priya Nair (Head of Operations)",
+      "text": "One button to approve the plan, and push the new depot route straight to the driver's phone.",
+      "startMs": 81558,
+      "endMs": 86573,
+      "tags": [
+        "v3"
+      ],
+      "triggerHint": "v3"
+    },
+    {
+      "id": "u13",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Are those company phones or personal ones?",
+      "startMs": 87273,
+      "endMs": 89920
+    },
+    {
+      "id": "u14",
+      "speaker": "client",
+      "speakerName": "Priya Nair (Head of Operations)",
+      "text": "Uh, a mix, I think? I'd have to check with HR.",
+      "startMs": 90320,
+      "endMs": 92642,
+      "tags": [
+        "open-q"
+      ]
+    },
+    {
+      "id": "u15",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Easy — we'll make the driver view a mobile web link. Where do sensor pings land today?",
+      "startMs": 93092,
+      "endMs": 98665
+    },
+    {
+      "id": "u16",
+      "speaker": "client",
+      "speakerName": "Priya Nair (Head of Operations)",
+      "text": "Every van pings every minute into Google Cloud, and we store everything in BigQuery for pharma audits.",
+      "startMs": 99115,
+      "endMs": 105059,
+      "tags": [
+        "arch-v2"
+      ]
+    },
+    {
+      "id": "u17",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Nice, the agent can read historical drift straight from BigQuery too.",
+      "startMs": 105759,
+      "endMs": 109707
+    },
+    {
+      "id": "u18",
+      "speaker": "client",
+      "speakerName": "Priya Nair (Head of Operations)",
+      "text": "Actually, when a vaccine van breaches four degrees, just auto-send the WhatsApp update to the clinic right away so they're not blindsided!",
+      "startMs": 110157,
+      "endMs": 118702,
+      "tags": [
+        "contradiction"
+      ],
+      "triggerHint": "contradiction"
+    },
+    {
+      "id": "u19",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Gotcha — let's definitely revisit that clinic WhatsApp rule versus keeping comms manual.",
+      "startMs": 119402,
+      "endMs": 125067
+    },
+    {
+      "id": "u20",
+      "speaker": "client",
+      "speakerName": "Priya Nair (Head of Operations)",
+      "text": "Fair point. Anyway, I'm visual — can you send a rough mockup next week?",
+      "startMs": 125517,
+      "endMs": 129604,
+      "tags": [
+        "show"
+      ]
+    },
+    {
+      "id": "u21",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Actually Priya, let me share my screen and show you what I have in mind before we hang up.",
+      "startMs": 130054,
+      "endMs": 135023
+    },
+    {
+      "id": "u22",
+      "speaker": "client",
+      "speakerName": "Priya Nair (Head of Operations)",
+      "text": "Wait, already? Oh awesome, yeah, let's see it!",
+      "startMs": 135473,
+      "endMs": 137795
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-server
+.env
+.env.local
+.DS_Store
+*.log
+/tmp
+.sessions
+.claude/settings.local.json

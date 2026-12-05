@@ -1,0 +1,105 @@
+{
+  "durationMs": 128418,
+  "utterances": [
+    {
+      "id": "u1",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Hey Maya, thanks for jumping on. Walk me through how your ops team handles supplier invoices today, and what is breaking.",
+      "startMs": 300,
+      "endMs": 7383
+    },
+    {
+      "id": "u2",
+      "speaker": "client",
+      "speakerName": "Maya (VP Ops, Client)",
+      "text": "Honestly, it is chaos. We process four hundred vendor invoices a week across spreadsheets and Slack threads. I need one clean Vendor Compliance and Invoice Approval Hub with a live intake queue showing vendor name, invoice amount, and compliance badges for W-9, SOC 2, and sanctions screening.",
+      "startMs": 8033,
+      "endMs": 25235,
+      "triggerHint": "v1"
+    },
+    {
+      "id": "u3",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Got it, central intake queue plus live compliance badges. What are the hard approval rules finance cares about most?",
+      "startMs": 26035,
+      "endMs": 32992
+    },
+    {
+      "id": "u4",
+      "speaker": "client",
+      "speakerName": "Maya (VP Ops, Client)",
+      "text": "Compliance is non-negotiable for our auditors. Every single invoice above ten thousand dollars must require manual CFO sign-off, with zero exceptions.",
+      "startMs": 33592,
+      "endMs": 42556
+    },
+    {
+      "id": "u5",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Clear — mandatory manual CFO sign-off over ten thousand dollars. What happens when an ops analyst opens a flagged invoice?",
+      "startMs": 43456,
+      "endMs": 50899
+    },
+    {
+      "id": "u6",
+      "speaker": "client",
+      "speakerName": "Maya (VP Ops, Client)",
+      "text": "Right now they bounce between five tabs. Give reviewers a side-by-side Risk Score panel when they click an invoice, with one-click Approve, Flag, or Escalate buttons, plus a red SLA breach countdown timer for anything stuck over forty-eight hours.",
+      "startMs": 51499,
+      "endMs": 65485,
+      "triggerHint": "v2"
+    },
+    {
+      "id": "u7",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Love that — side-by-side risk drawer and 48-hour SLA timers. Any cloud or security constraints before we architect the backend?",
+      "startMs": 66335,
+      "endMs": 74349
+    },
+    {
+      "id": "u8",
+      "speaker": "client",
+      "speakerName": "Maya (VP Ops, Client)",
+      "text": "Yes, it has to run on Google Cloud Run in the Singapore region for data residency, and we cannot store raw bank account PII inside application logs. Oh, and what ERP connector should we wire first — NetSuite or SAP?",
+      "startMs": 74949,
+      "endMs": 87621
+    },
+    {
+      "id": "u9",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Noted as an open question for NetSuite versus SAP. What about your high-volume freight carriers — are they hitting bottlenecks too?",
+      "startMs": 88421,
+      "endMs": 95657
+    },
+    {
+      "id": "u10",
+      "speaker": "client",
+      "speakerName": "Maya (VP Ops, Client)",
+      "text": "Oh, huge bottleneck. Our Tier-1 preferred carriers are threatening late fees when approvals stall. So for preferred vendors, anything under twenty-five thousand dollars needs zero-touch auto-approval straight to payout so the CFO is not bogged down.",
+      "startMs": 96307,
+      "endMs": 110024,
+      "triggerHint": "contradiction"
+    },
+    {
+      "id": "u11",
+      "speaker": "client",
+      "speakerName": "Maya (VP Ops, Client)",
+      "text": "And one last thing for Monday board review — add a CFO Auto-Rule Policy toggle bar at the top plus an Executive Audit Export modal that generates a signed compliance summary in one click.",
+      "startMs": 110924,
+      "endMs": 121022,
+      "triggerHint": "v3"
+    },
+    {
+      "id": "u12",
+      "speaker": "client",
+      "speakerName": "Maya (VP Ops, Client)",
+      "text": "This is clicking into place fast. Wait — can we actually see what this looks like right now before we hang up?",
+      "startMs": 121772,
+      "endMs": 127889
+    }
+  ]
+}

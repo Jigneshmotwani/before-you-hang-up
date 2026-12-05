@@ -1,0 +1,220 @@
+{
+  "durationMs": 186958,
+  "utterances": [
+    {
+      "id": "u1",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Hey Daniel, appreciate you squeezing me in. Sounds like you're on the move?",
+      "startMs": 300,
+      "endMs": 4433
+    },
+    {
+      "id": "u2",
+      "speaker": "client",
+      "speakerName": "Daniel Ong",
+      "text": "Yeah, sorry Alex, just hopped on the MRT back to Raffles Place. Bit noisy, hope you can hear me.",
+      "startMs": 4983,
+      "endMs": 11253,
+      "tags": [
+        "no-op"
+      ]
+    },
+    {
+      "id": "u3",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Loud and clear. Walk me through what's actually breaking in motor claims right now.",
+      "startMs": 11803,
+      "endMs": 16911
+    },
+    {
+      "id": "u4",
+      "speaker": "client",
+      "speakerName": "Daniel Ong",
+      "text": "Honestly Alex, I don't even know what a tool for this looks like — we're just drowning in a shared inbox. Four hundred motor claims a week. Photos, police reports, workshop quotes, all dumped in one place. Adjusters burn half their day just sorting emails.",
+      "startMs": 17511,
+      "endMs": 36458,
+      "tags": [
+        "spec"
+      ]
+    },
+    {
+      "id": "u5",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "What if an intake agent reads the mailbox first and pulls out policy number, quote, and a one-line summary?",
+      "startMs": 37108,
+      "endMs": 43610
+    },
+    {
+      "id": "u6",
+      "speaker": "client",
+      "speakerName": "Daniel Ong",
+      "text": "Yeah, that's actually way closer. If everything lands in one clean queue with the attachments already grouped and summarized, my team can finally breathe.",
+      "startMs": 44260,
+      "endMs": 56520,
+      "tags": [
+        "v1",
+        "arch-v1"
+      ],
+      "triggerHint": "v1"
+    },
+    {
+      "id": "u7",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "And when an adjuster actually opens a claim, what slows them down the most?",
+      "startMs": 57320,
+      "endMs": 61825
+    },
+    {
+      "id": "u8",
+      "speaker": "client",
+      "speakerName": "Daniel Ong",
+      "text": "Spotting inflated workshop bills. If the AI could estimate damage from the photos right next to the workshop quote and highlight anything way off, that'd be huge.",
+      "startMs": 62425,
+      "endMs": 73803,
+      "tags": [
+        "v2"
+      ],
+      "triggerHint": "v2"
+    },
+    {
+      "id": "u9",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Should the system make decisions on sketchy claims, or only recommend?",
+      "startMs": 74603,
+      "endMs": 78968
+    },
+    {
+      "id": "u10",
+      "speaker": "client",
+      "speakerName": "Daniel Ong",
+      "text": "Wait, no, don't let it touch denials though. A human has to sign off every rejection, no exceptions. Regulatory nightmare otherwise.",
+      "startMs": 79568,
+      "endMs": 90621,
+      "tags": [
+        "constraint-A"
+      ]
+    },
+    {
+      "id": "u11",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Hard rule: AI recommends, humans sign off every denial. Where does fraud fit into this?",
+      "startMs": 91321,
+      "endMs": 98008
+    },
+    {
+      "id": "u12",
+      "speaker": "client",
+      "speakerName": "Daniel Ong",
+      "text": "We need a fraud agent in the loop too, checking claimant history and workshops against our blacklist. Our fraud team guards the exact rules though — I'll get them to send those over.",
+      "startMs": 98608,
+      "endMs": 111658,
+      "tags": [
+        "workflow",
+        "open-q"
+      ]
+    },
+    {
+      "id": "u13",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "No problem, I'll wire up placeholder fraud rules for now and swap them in once your team shares the real ones.",
+      "startMs": 112308,
+      "endMs": 118716
+    },
+    {
+      "id": "u14",
+      "speaker": "client",
+      "speakerName": "Daniel Ong",
+      "text": "My team leads are also flying blind on workload. They keep asking who's overloaded — claims per adjuster, and anything close to breaching our five-day SLA.",
+      "startMs": 119366,
+      "endMs": 130373,
+      "tags": [
+        "v3"
+      ],
+      "triggerHint": "v3"
+    },
+    {
+      "id": "u15",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Quick check on that SLA — five calendar days, or working days?",
+      "startMs": 131173,
+      "endMs": 135352
+    },
+    {
+      "id": "u16",
+      "speaker": "client",
+      "speakerName": "Daniel Ong",
+      "text": "Wait, working days, not calendar days. Otherwise weekends blow up every report.",
+      "startMs": 135902,
+      "endMs": 142079,
+      "tags": [
+        "refine"
+      ]
+    },
+    {
+      "id": "u17",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Makes total sense. Any infrastructure or compliance constraints I should know before we sketch the architecture?",
+      "startMs": 142729,
+      "endMs": 149370
+    },
+    {
+      "id": "u18",
+      "speaker": "client",
+      "speakerName": "Daniel Ong",
+      "text": "We're all in on Google Cloud, and compliance is strict — all claims data and photos have to stay in Singapore.",
+      "startMs": 149970,
+      "endMs": 158236,
+      "tags": [
+        "arch-v2"
+      ]
+    },
+    {
+      "id": "u19",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "GCP Singapore region, strict data residency. Locked in.",
+      "startMs": 159036,
+      "endMs": 163215
+    },
+    {
+      "id": "u20",
+      "speaker": "client",
+      "speakerName": "Daniel Ong",
+      "text": "Actually, hold on — if the fraud agent is over ninety percent sure it's a blacklisted workshop, just auto-decline it and close it, don't waste my team's time!",
+      "startMs": 163865,
+      "endMs": 175522,
+      "tags": [
+        "contradiction"
+      ],
+      "triggerHint": "contradiction"
+    },
+    {
+      "id": "u21",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Actually Daniel, let me share my screen and show you what I have in mind before we hang up.",
+      "startMs": 176372,
+      "endMs": 181480,
+      "tags": [
+        "show"
+      ]
+    },
+    {
+      "id": "u22",
+      "speaker": "client",
+      "speakerName": "Daniel Ong",
+      "text": "Wait — you already have something I can look at? Yeah, let's see it!",
+      "startMs": 182130,
+      "endMs": 186310
+    }
+  ]
+}

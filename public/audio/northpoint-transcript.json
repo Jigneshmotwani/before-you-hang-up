@@ -1,0 +1,237 @@
+{
+  "durationMs": 142341,
+  "utterances": [
+    {
+      "id": "u1",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Hey Dr. Farah, thanks for squeezing me in between patients.",
+      "startMs": 300,
+      "endMs": 3876
+    },
+    {
+      "id": "u2",
+      "speaker": "client",
+      "speakerName": "Dr Farah Rahman (Medical Director)",
+      "text": "No worries, Alex — I've got ten minutes before my next consult, so go ahead.",
+      "startMs": 4326,
+      "endMs": 8738,
+      "tags": [
+        "no-op"
+      ]
+    },
+    {
+      "id": "u3",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "You mentioned mornings across your six clinics are chaotic. Where's the real bottleneck?",
+      "startMs": 9188,
+      "endMs": 14342
+    },
+    {
+      "id": "u4",
+      "speaker": "client",
+      "speakerName": "Dr Farah Rahman (Medical Director)",
+      "text": "The front desk. Sixty, seventy walk-ins before ten, and my nurses spend all morning repeating the same questions — symptoms, allergies, current meds.",
+      "startMs": 14792,
+      "endMs": 24731,
+      "tags": [
+        "spec"
+      ]
+    },
+    {
+      "id": "u5",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "What if a multilingual intake agent collects symptoms before they reach the counter and drafts a clean summary for the doctor?",
+      "startMs": 25281,
+      "endMs": 32247
+    },
+    {
+      "id": "u6",
+      "speaker": "client",
+      "speakerName": "Dr Farah Rahman (Medical Director)",
+      "text": "Yes! They scan a QR code in the waiting room, chat on their phone, and get a queue number — no app, no login.",
+      "startMs": 32747,
+      "endMs": 39388,
+      "tags": [
+        "v1",
+        "arch-v1"
+      ],
+      "triggerHint": "v1"
+    },
+    {
+      "id": "u7",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "And what does the doctor need to see before calling them in?",
+      "startMs": 40038,
+      "endMs": 43149
+    },
+    {
+      "id": "u8",
+      "speaker": "client",
+      "speakerName": "Dr Farah Rahman (Medical Director)",
+      "text": "A quick triage card — symptoms, how long, allergies, meds. And anything urgent like chest pain jumps straight to the top.",
+      "startMs": 43599,
+      "endMs": 50704,
+      "tags": [
+        "v2",
+        "workflow"
+      ],
+      "triggerHint": "v2"
+    },
+    {
+      "id": "u9",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Should the agent also reassure patients or suggest what might be going on while they wait?",
+      "startMs": 51354,
+      "endMs": 56370
+    },
+    {
+      "id": "u10",
+      "speaker": "client",
+      "speakerName": "Dr Farah Rahman (Medical Director)",
+      "text": "Wait — no diagnosis, strictly zero medical advice! Our liability board would shut that down immediately. It only collects info.",
+      "startMs": 56820,
+      "endMs": 64018,
+      "tags": [
+        "constraint-A"
+      ]
+    },
+    {
+      "id": "u11",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Hard guardrail, got it. What about languages and accessibility?",
+      "startMs": 64568,
+      "endMs": 68562
+    },
+    {
+      "id": "u12",
+      "speaker": "client",
+      "speakerName": "Dr Farah Rahman (Medical Director)",
+      "text": "Huge deal. Half our morning crowd are seniors, so it needs English, Mandarin, Malay, and Tamil — with big text and buttons.",
+      "startMs": 69012,
+      "endMs": 76164,
+      "tags": [
+        "v3"
+      ],
+      "triggerHint": "v3"
+    },
+    {
+      "id": "u13",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Voice input too for elderly patients, or text only?",
+      "startMs": 76814,
+      "endMs": 80389
+    },
+    {
+      "id": "u14",
+      "speaker": "client",
+      "speakerName": "Dr Farah Rahman (Medical Director)",
+      "text": "Good question — our lobby gets loud, so let me check with my head nurse first.",
+      "startMs": 80839,
+      "endMs": 85019,
+      "tags": [
+        "open-q"
+      ]
+    },
+    {
+      "id": "u15",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Does phase one need to integrate with your clinic management system?",
+      "startMs": 85519,
+      "endMs": 89141
+    },
+    {
+      "id": "u16",
+      "speaker": "client",
+      "speakerName": "Dr Farah Rahman (Medical Director)",
+      "text": "Our CMS is ancient — only our IT lead, Marcus, understands it. Keep it standalone for now, and patient data must stay in Singapore.",
+      "startMs": 89591,
+      "endMs": 97161,
+      "tags": [
+        "arch-v2",
+        "open-q"
+      ]
+    },
+    {
+      "id": "u17",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Standalone in Singapore for phase one, and we'll bring Marcus in later.",
+      "startMs": 97811,
+      "endMs": 102130
+    },
+    {
+      "id": "u18",
+      "speaker": "client",
+      "speakerName": "Dr Farah Rahman (Medical Director)",
+      "text": "My two clinic partners are skeptical — we meet Thursday, so could we have a few slides I can walk them through?",
+      "startMs": 102580,
+      "endMs": 108106,
+      "tags": [
+        "slides"
+      ]
+    },
+    {
+      "id": "u19",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Done — we'll build a crisp partner deck with the ROI and safety guardrails.",
+      "startMs": 108706,
+      "endMs": 113304
+    },
+    {
+      "id": "u20",
+      "speaker": "client",
+      "speakerName": "Dr Farah Rahman (Medical Director)",
+      "text": "Actually, for simple coughs and fevers while they're waiting, maybe the agent can suggest over-the-counter pharmacy meds to keep them calm and clear minor cases faster.",
+      "startMs": 113754,
+      "endMs": 122903,
+      "tags": [
+        "contradiction"
+      ],
+      "triggerHint": "contradiction"
+    },
+    {
+      "id": "u21",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Noted — I'll flag that against the zero-advice guardrail so we align with your partners.",
+      "startMs": 123553,
+      "endMs": 128754
+    },
+    {
+      "id": "u22",
+      "speaker": "client",
+      "speakerName": "Dr Farah Rahman (Medical Director)",
+      "text": "Great. I've got two minutes left — when can I see what this would look like?",
+      "startMs": 129204,
+      "endMs": 133105,
+      "tags": [
+        "show"
+      ]
+    },
+    {
+      "id": "u23",
+      "speaker": "engineer",
+      "speakerName": "Alex (FDE)",
+      "text": "Actually Farah, let me share my screen and show you what I have in mind before we hang up.",
+      "startMs": 133555,
+      "endMs": 138059
+    },
+    {
+      "id": "u24",
+      "speaker": "client",
+      "speakerName": "Dr Farah Rahman (Medical Director)",
+      "text": "Wait, already? Alright, share away — let's see it!",
+      "startMs": 138509,
+      "endMs": 141900
+    }
+  ]
+}
